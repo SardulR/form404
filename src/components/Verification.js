@@ -24,7 +24,7 @@ const Verification = ({useremail}) => {
   try {
     const enteredOtp = otp.join("");
     await axios.post(
-      "https://api.mlcoe.live/api/v1/student/verify",
+      "https://api.mlcoe.tech/api/v1/student/verify",
       { otp: enteredOtp},
       {
         withCredentials: true,
@@ -42,7 +42,7 @@ const Verification = ({useremail}) => {
 
   const handleResend = async() => {
     try {
-       await axios.get("https://api.mlcoe.live/api/v1/student/resend-otp",{withCredentials:true})
+       await axios.get("https://api.mlcoe.tech/api/v1/student/resend-otp",{withCredentials:true})
       toast.info("OTP Resent!", {
         position: "top-right",
         autoClose: 3000,
