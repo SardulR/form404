@@ -106,7 +106,7 @@ const handleCaptcha = async(token) => {
         mobileNumber:mobile,
         domain:domain
       };
-       await axios.post(`https://api.mlcoe.live/api/v1/student/register`,
+       await axios.post(`https://api.mlcoe.tech/api/v1/student/register`,
         formData,
         { withCredentials: true } 
       );
